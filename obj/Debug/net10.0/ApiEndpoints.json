@@ -1,0 +1,34 @@
+[
+  {
+    "ContainingType": "CryptoController",
+    "Method": "Decrypt",
+    "RelativePath": "api/Crypto/decrypt",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "DotnetApi.Models.CryptoRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CryptoController",
+    "Method": "Encrypt",
+    "RelativePath": "api/Crypto/encrypt",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "DotnetApi.Models.CryptoRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
